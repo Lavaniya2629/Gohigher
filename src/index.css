@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 18s linear infinite;
+}
+.hero-image img {
+  width: 420px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+.hero-image-wrapper {
+  position: relative;
+}
+
+.hero-blob {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  background: #111;
+  border-radius: 58% 42% 45% 55% / 55% 45% 58% 42%;
+  z-index: 1;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 2;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  padding: 80px 8%;
+}
+
+.hero-btn {
+  background: #0b2c6f;
+}
+
+.pricing {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  padding: 100px 8%;
+  gap: 40px;
+}
+
+.pricing-content h2 {
+  font-size: 42px;
+  color: #0b1c55;
+}
+
+.pricing-content p {
+  margin: 15px 0 30px;
+  color: #555;
+}
+
+.pricing-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 12px;
+  background: #f5f7ff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.pricing-img {
+  width: 100%;
+  max-width: 420px;
+}
+.input-style {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #f2f2f2;
+  outline: none;
+  border: none;
+  font-size: 14px;
+}
+
+.input-style:focus {
+  outline: 2px solid #1d4ed8;
+  background: #fff;
+}
